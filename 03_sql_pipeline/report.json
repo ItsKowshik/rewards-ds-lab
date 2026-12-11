@@ -1,0 +1,11 @@
+{
+  "raw_rows": 140478,
+  "stg_rows": 140183,
+  "duplicates_removed": 150,
+  "rejected_by_reason": {
+    "future_ts": 40,
+    "negative_payout": 25,
+    "null_user": 80
+  },
+  "rows_reconcile": true
+}

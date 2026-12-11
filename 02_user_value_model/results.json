@@ -1,0 +1,45 @@
+{
+  "random_split": {
+    "naive_scaled_early_rev": {
+      "rmse": 1.4835,
+      "r2": 0.2519,
+      "spearman": 0.6666,
+      "bias": 0.0023
+    },
+    "ridge": {
+      "rmse": 1.2462,
+      "r2": 0.4721,
+      "spearman": 0.6843,
+      "bias": 0.0135
+    },
+    "gbm": {
+      "rmse": 1.2616,
+      "r2": 0.4589,
+      "spearman": 0.6948,
+      "bias": 0.012
+    }
+  },
+  "time_split": {
+    "naive_scaled_early_rev": {
+      "rmse": 1.5081,
+      "r2": 0.0938,
+      "spearman": 0.6831,
+      "bias": 0.2423
+    },
+    "ridge": {
+      "rmse": 1.2058,
+      "r2": 0.4207,
+      "spearman": 0.6941,
+      "bias": 0.2464
+    },
+    "gbm": {
+      "rmse": 1.1875,
+      "r2": 0.4381,
+      "spearman": 0.7071,
+      "bias": 0.2518
+    }
+  },
+  "top_decile_share_of_revenue": 0.282,
+  "n_train": 28093,
+  "n_test": 11907
+}

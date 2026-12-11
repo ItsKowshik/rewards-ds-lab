@@ -1,0 +1,20 @@
+{
+  "true_ate": 0.1394,
+  "srm_clean_p": 1.0,
+  "srm_broken_p": 0.000137,
+  "ate_plain": 0.1306,
+  "se_plain": 0.0085,
+  "ate_cuped": 0.1305,
+  "se_cuped": 0.0073,
+  "se_reduction_pct": 14.8,
+  "theta": 0.973,
+  "n_per_arm_for_mde_0.05": 6883,
+  "n_per_arm_for_mde_0.05_cuped": 4998,
+  "peeking_false_positive": 0.198,
+  "single_look_false_positive": 0.05,
+  "uplift_corr_with_true_tau": 0.725,
+  "treat_share_policy": 0.776,
+  "true_gain_per_user_treat_all": 0.1395,
+  "true_gain_per_user_policy": 0.1495,
+  "true_gain_per_user_oracle": 0.1581
+}
